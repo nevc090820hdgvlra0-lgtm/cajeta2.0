@@ -1,0 +1,52 @@
+ body {
+            background-color: black;
+            font-family: 'Open Sans', sans-serif; /* Fuente amena y simple para el cuerpo */
+            color: #e0e0e0; /* Gris claro para el texto general */
+        }
+h1{
+    font-size: 72px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: peru;
+    border-color: blueviolet;
+border-width: 10px;
+border-radius: 5px;
+border-style: solid;
+border-width: 20%;
+}
+p{
+    text-align: center;
+    font-size: 24px;
+    color:darkcyan;
+    border: 5px  palevioletred;
+    border-style: solid;
+    border-radius: 10px;
+    border-style: solid;
+
+}
+.img1{
+border-style: dotted;
+border-color: blueviolet;
+border-width: 10px;
+border-radius: 5px;
+}
+
+.cajeta {
+    text-align: justify;
+    font-size: 20px;
+    color: darkcyan;
+    border: 5px  palevioletred;
+    border-style: solid;
+    border-radius: 10px;
+}
+.proceso {
+    text-align: justify;
+    font-size: 20px;
+    color: darkcyan;
+    border: 5px  palevioletred;
+    border-style: solid;
+    border-radius: 10px;
+}
+h2 {
+    color: peru;
+}
